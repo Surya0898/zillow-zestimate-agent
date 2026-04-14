@@ -1,0 +1,14 @@
+cat > .gitignore << 'EOF'
+venv/
+.venv/
+env/
+.zillow_browser_profile/
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.env
+.DS_Store
+.vscode/
+.idea/
+EOF
